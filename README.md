@@ -2,6 +2,8 @@
 
 Resumix is an AI-powered resume analysis tool that helps you understand how well your resume matches job descriptions and provides actionable feedback to improve your chances of getting hired.
 
+> **Current Status:** Rebuilt on Next.js 16 (`16.0.0`) + React 19 (`19.2.0`) as of October 31, 2025 (`bd81b24`), with server API routes (`app/api/analyze-resume`, `parse-file`, `validate-job`, `validate-resume`), mobile components, and Zustand state management.
+
 ## Features
 
 - **Resume Upload**: Supports PDF, DOCX, TXT, and Markdown files
@@ -35,11 +37,7 @@ npm install
 ```
 
 3. Set up environment variables:
-```bash
-cp .env.local.example .env.local
-```
-
-4. Add your OpenRouter API key to `.env.local`:
+Create a `.env.local` file in the project root with your OpenRouter API key:
 ```
 NEXT_PUBLIC_OPENROUTER_API_KEY=your_api_key_here
 ```
